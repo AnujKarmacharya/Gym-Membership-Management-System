@@ -1,0 +1,16 @@
+# Compiled Java files
+*.class
+
+# BlueJ files
+*.ctxt
+package.bluej
+
+# IDE files
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
